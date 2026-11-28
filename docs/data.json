@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-11-28",
+      "name": "Kirklees - W9 Sat Long Run - 14km Hilly Lon",
+      "distance_km": 14.02,
+      "duration": "1:27:02",
+      "pace": "6:12 /km",
+      "avg_hr": 144,
+      "elevation_gain": 126,
+      "elevation_loss": 292
+    },
+    {
       "date": "2026-11-26",
       "name": "Kirklees - W9 Thu Easy Run #2 - 6.5km Easy",
       "distance_km": 6.51,
@@ -589,16 +599,6 @@
       "avg_hr": 133,
       "elevation_gain": 60,
       "elevation_loss": 177
-    },
-    {
-      "date": "2026-06-26",
-      "name": "Copeland - Anaerobic",
-      "distance_km": 9.3,
-      "duration": "1:00:43",
-      "pace": "6:31 /km",
-      "avg_hr": 141,
-      "elevation_gain": 69,
-      "elevation_loss": 77
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-11-27T18:35:51Z"
+  "updated": "2026-11-28T17:16:06Z"
 }
