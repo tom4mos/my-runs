@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-11-30",
+      "name": "Kirklees - W10 Mon Easy Run - 7.5km Easy Ru",
+      "distance_km": 7.51,
+      "duration": "47:48",
+      "pace": "6:21 /km",
+      "avg_hr": 143,
+      "elevation_gain": 79,
+      "elevation_loss": 146
+    },
+    {
       "date": "2026-11-28",
       "name": "Kirklees - W9 Sat Long Run - 14km Hilly Lon",
       "distance_km": 14.02,
@@ -589,16 +599,6 @@
       "avg_hr": 137,
       "elevation_gain": 106,
       "elevation_loss": 150
-    },
-    {
-      "date": "2026-06-27",
-      "name": "Kirklees - Cut Short Heat",
-      "distance_km": 6.11,
-      "duration": "38:32",
-      "pace": "6:18 /km",
-      "avg_hr": 133,
-      "elevation_gain": 60,
-      "elevation_loss": 177
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-11-29T17:20:38Z"
+  "updated": "2026-11-30T21:50:16Z"
 }
