@@ -1,6 +1,26 @@
 {
   "runs": [
     {
+      "date": "2026-12-03",
+      "name": "Kirklees - W10 Thu Easy Run #2 - 7km Easy R",
+      "distance_km": 7.03,
+      "duration": "44:59",
+      "pace": "6:23 /km",
+      "avg_hr": 132,
+      "elevation_gain": 46,
+      "elevation_loss": 123
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Kirklees - W10 Wed Intervals - 400s into 20",
+      "distance_km": 8.56,
+      "duration": "57:36",
+      "pace": "6:43 /km",
+      "avg_hr": 136,
+      "elevation_gain": 66,
+      "elevation_loss": 121
+    },
+    {
       "date": "2026-11-30",
       "name": "Kirklees - W10 Mon Easy Run - 7.5km Easy Ru",
       "distance_km": 7.51,
@@ -579,26 +599,6 @@
       "avg_hr": 138,
       "elevation_gain": 47,
       "elevation_loss": 124
-    },
-    {
-      "date": "2026-06-30",
-      "name": "Kirklees - Base",
-      "distance_km": 8.49,
-      "duration": "54:06",
-      "pace": "6:22 /km",
-      "avg_hr": 137,
-      "elevation_gain": 73,
-      "elevation_loss": 120
-    },
-    {
-      "date": "2026-06-29",
-      "name": "Kirklees - Base",
-      "distance_km": 10.94,
-      "duration": "1:11:09",
-      "pace": "6:30 /km",
-      "avg_hr": 137,
-      "elevation_gain": 106,
-      "elevation_loss": 150
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-12-02T06:23:49Z"
+  "updated": "2026-12-03T10:51:35Z"
 }
