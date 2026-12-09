@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-12-09",
+      "name": "Kirklees - W11 Wed Tempo - Over and Unders",
+      "distance_km": 5.15,
+      "duration": "31:23",
+      "pace": "6:05 /km",
+      "avg_hr": 139,
+      "elevation_gain": 20,
+      "elevation_loss": 87
+    },
+    {
       "date": "2026-12-07",
       "name": "Kirklees - W11 Mon Easy Run - 7.5km Easy Ru",
       "distance_km": 7.52,
@@ -589,16 +599,6 @@
       "avg_hr": 139,
       "elevation_gain": 61,
       "elevation_loss": 134
-    },
-    {
-      "date": "2026-07-05",
-      "name": "Kirklees - Base",
-      "distance_km": 8.51,
-      "duration": "54:05",
-      "pace": "6:21 /km",
-      "avg_hr": 142,
-      "elevation_gain": 83,
-      "elevation_loss": 119
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-12-08T21:01:29Z"
+  "updated": "2026-12-09T23:47:54Z"
 }
