@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-12-12",
+      "name": "Kirklees - W11 Sat Long Run - 10km Block Lo",
+      "distance_km": 10.03,
+      "duration": "1:03:06",
+      "pace": "6:17 /km",
+      "avg_hr": 139,
+      "elevation_gain": 80,
+      "elevation_loss": 145
+    },
+    {
       "date": "2026-12-10",
       "name": "Kirklees - W11 Thu Easy Run #2 - 7km Easy R",
       "distance_km": 7.02,
@@ -589,16 +599,6 @@
       "avg_hr": 157,
       "elevation_gain": 70,
       "elevation_loss": 157
-    },
-    {
-      "date": "2026-07-08",
-      "name": "Kirklees - Base",
-      "distance_km": 8.46,
-      "duration": "54:08",
-      "pace": "6:24 /km",
-      "avg_hr": 138,
-      "elevation_gain": 46,
-      "elevation_loss": 129
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-12-12T02:00:16Z"
+  "updated": "2026-12-13T00:46:03Z"
 }
