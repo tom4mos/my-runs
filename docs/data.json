@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-12-16",
+      "name": "Kirklees - W12 Wed Easy Run - 5.5km Easy Ru",
+      "distance_km": 5.51,
+      "duration": "36:20",
+      "pace": "6:35 /km",
+      "avg_hr": 133,
+      "elevation_gain": 33,
+      "elevation_loss": 87
+    },
+    {
       "date": "2026-12-15",
       "name": "Kirklees - W12 Tue Taper Intervals - Race P",
       "distance_km": 6.12,
@@ -589,16 +599,6 @@
       "avg_hr": 143,
       "elevation_gain": 15,
       "elevation_loss": 80
-    },
-    {
-      "date": "2026-07-15",
-      "name": "Kirklees Running",
-      "distance_km": 5.12,
-      "duration": "30:38",
-      "pace": "5:59 /km",
-      "avg_hr": 139,
-      "elevation_gain": 42,
-      "elevation_loss": 80
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-12-16T04:00:20Z"
+  "updated": "2026-12-16T19:13:43Z"
 }
