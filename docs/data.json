@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "date": "2026-12-15",
+      "name": "Kirklees - W12 Tue Taper Intervals - Race P",
+      "distance_km": 6.12,
+      "duration": "40:44",
+      "pace": "6:39 /km",
+      "avg_hr": 133,
+      "elevation_gain": 46,
+      "elevation_loss": 87
+    },
+    {
       "date": "2026-12-12",
       "name": "Kirklees - W11 Sat Long Run - 10km Block Lo",
       "distance_km": 10.03,
@@ -589,16 +599,6 @@
       "avg_hr": 139,
       "elevation_gain": 42,
       "elevation_loss": 80
-    },
-    {
-      "date": "2026-07-11",
-      "name": "Kirklees - 10K Plan with Garmin Run Coach",
-      "distance_km": 10.01,
-      "duration": "55:56",
-      "pace": "5:35 /km",
-      "avg_hr": 157,
-      "elevation_gain": 70,
-      "elevation_loss": 157
     }
   ],
   "personal_bests": {
@@ -619,5 +619,5 @@
       "date": "2026-06-20"
     }
   },
-  "updated": "2026-12-15T05:56:48Z"
+  "updated": "2026-12-16T04:00:20Z"
 }
