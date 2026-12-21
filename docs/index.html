@@ -417,6 +417,7 @@
   <span style="display:block">Data from Garmin Connect</span>
   <span style="display:block">Updates daily at 11:00 UTC (<span id="schedule-local"></span> local)</span>
   <span style="display:block" id="local-time"></span>
+  <span style="display:block" id="code-updated"></span>
 </footer>
 
 <div id="sync-section">
@@ -795,6 +796,20 @@
   }
   updateClock();
   setInterval(updateClock, 1000);
+
+  // When the site code was last changed: latest commit not made by the daily data bot
+  fetch('https://api.github.com/repos/tom4mos/my-runs/commits?per_page=100')
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(commits => {
+      const c = commits.find(c => !c.commit.message.startsWith('chore: update run data'));
+      if (!c) return;
+      const d = new Date(c.commit.committer.date);
+      const el = document.getElementById('code-updated');
+      el.textContent = 'Site code last updated ' +
+        d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) +
+        ' at ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', hour12: false });
+    })
+    .catch(() => {});
 
   document.getElementById('btn-daily').addEventListener('click', () => setView('daily'));
   document.getElementById('btn-weekly').addEventListener('click', () => setView('weekly'));
